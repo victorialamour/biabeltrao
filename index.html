@@ -20,7 +20,7 @@
 <link rel="preload" as="image" href="fotos/hero.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
 
 <style>
   :root{
@@ -901,6 +901,9 @@
   .todo{font-size:12px}
   .hero .hero__mono{margin:0 auto 18px}
   @media (min-width:1024px){.hero .hero__mono{margin:0 0 22px}}
+  /* Nome em letra manuscrita elegante no topo */
+  .hero .hero__script{display:block;margin:0 auto 10px;font-family:'Pinyon Script',cursive;font-weight:400;font-size:clamp(3.4rem,17vw,5rem);line-height:1.05;letter-spacing:0;color:#fff;text-align:center;text-shadow:0 2px 22px rgba(24,17,13,.4)}
+  @media (min-width:1024px){.hero .hero__script{margin:0 0 8px;text-align:left;font-size:clamp(4.4rem,6vw,6.4rem)}}
 </style>
 </head>
 <body class="nv-off">
@@ -938,8 +941,8 @@
     <figure class="split__half hero__ph"><img src="fotos/hero.jpg" fetchpriority="high" decoding="async" alt="Noiva de olhos fechados, cachos soltos, brinco de pérola e pele iluminada"></figure>
   </div>
   <div class="hero__copy">
-    <svg class="hero__mono" role="img" aria-label="Logo Bia Beltrão"><use href="#mono"/></svg>
-    <span class="hero__eyebrow">Bia Beltrão · Maquiadora</span>
+    <span class="hero__script" aria-hidden="true">Bia Beltrão</span>
+    <span class="hero__eyebrow">Maquiadora</span>
     <h1 class="sr-only">Bia Beltrão, maquiadora em Recife. A maquiagem certa parece que sempre esteve ali.</h1>
   </div>
   <!-- CONSULTA DE DATA: abre o WhatsApp com os dados escolhidos -->
