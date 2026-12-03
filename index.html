@@ -901,7 +901,7 @@
   .todo{font-size:12px}
 </style>
 </head>
-<body>
+<body class="nv-off">
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="mono" viewBox="0 0 60 80">
@@ -1262,8 +1262,8 @@
 (function(){var b=document.querySelectorAll('.dcard');if(!('IntersectionObserver' in window)){b.forEach(function(e){e.classList.add('is-in')});return}
 var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){var i=[].indexOf.call(b,x.target);setTimeout(function(){x.target.classList.add('is-in')},(i%2)*140);io.unobserve(x.target)}})},{threshold:.35});b.forEach(function(e){io.observe(e)})})();
 </script>
-<button class="nv-toggle" type="button" id="nvToggle">Ocultar notas</button>
-<script>(function(){var b=document.getElementById("nvToggle");b.addEventListener("click",function(){var off=document.body.classList.toggle("nv-off");b.textContent=off?"Mostrar notas":"Ocultar notas"})})();</script>
+<button class="nv-toggle" type="button" id="nvToggle">Ver notas do site</button>
+<script>(function(){var b=document.getElementById("nvToggle");b.addEventListener("click",function(){var off=document.body.classList.toggle("nv-off");b.textContent=off?"Ver notas do site":"Ocultar notas"})})();</script>
 <script>
 (function(){
   var NUM='5581991341714'; // mesmo número do botão do site (confirmar com a Bia)
